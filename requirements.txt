@@ -1,0 +1,17 @@
+# Merged Requirements for NPS Assignment (TEC-323: Sections I.4 - VI.4)
+# Verified on Apple M1 CPU (macOS Darwin 24.6.0 arm64), Python 3.13.4:
+# Exact verified versions: torch==2.15.0, torchvision==0.29.2, numpy==2.5.1,
+# pandas==3.0.5, matplotlib==3.11.2, scikit-learn==1.10.0, scipy==1.18.1,
+# pillow==13.0.0, captum==0.9.0, shap==0.54.1, lime==0.2.0.1
+
+torch>=2.3.0
+torchvision>=0.18.0
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+scipy>=1.11.0
+pillow>=10.0.0
+captum>=0.7.0
+shap>=0.45.0
+lime>=0.2.0.1

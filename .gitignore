@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+data/
+*/data/
+*.pt
+*.pth
+*.zip
+results_quick/
