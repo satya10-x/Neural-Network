@@ -1,0 +1,29 @@
+scenario,phase,step_trigger,slip_prob,finite_horizon_opt_H50,vi_policy_ret_gamma95,vi_policy_ret_gamma90,vi_policy_ret_gamma99,diff_fh_minus_vi95,diff_fh_minus_vi90,diff_fh_minus_vi99,exact_match_gamma95
+sudden_goal_move,initial,0,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+sudden_goal_move,"after_sudden_goal_move->(1, 6)",2500,0.0,9.8,9.8,9.8,9.8,0.0,0.0,0.0,True
+wall_opens,initial,0,0.0,9.55,9.55,9.55,9.55,0.0,0.0,0.0,True
+wall_opens,"after_wall_opens_gate@(3,3),(4,3)",2500,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+reward_swap,initial,0,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+reward_swap,"after_reward_swap_goal(5,5)<->(2,6)",2500,0.0,11.6,11.6,11.6,11.6,0.0,0.0,0.0,True
+gradual_drift,initial,0,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+gradual_drift,"after_gradual_drift_stage1->(4, 6)",2000,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+gradual_drift,"after_gradual_drift_stage2->(3, 6)",2250,0.0,9.7,9.7,9.7,9.7,0.0,0.0,0.0,True
+gradual_drift,"after_gradual_drift_stage3->(2, 6)",2500,0.0,9.75,9.75,9.75,9.75,0.0,0.0,0.0,True
+gradual_drift,"after_gradual_drift_stage4->(1, 6)",2750,0.0,9.7,9.7,9.7,9.7,0.0,0.0,0.0,True
+stochastic_slip,initial,0,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+stochastic_slip,"after_stochastic_slip_0.25+goal(1,5)",2500,0.25,8.744045,6.505906,6.505906,8.715338,2.238139,2.238139,0.028707,False
+high_slip_0.30,initial,0,0.3,9.267691,9.239623,8.875824,9.236666,0.028068,0.391867,0.031025,False
+high_slip_0.30,"after_sudden_goal_move->(1, 6)",2500,0.3,9.555782,9.553612,9.548054,9.553612,0.00217,0.007728,0.00217,False
+unseen_maze_1,initial,0,0.0,9.6,9.6,9.6,9.6,0.0,0.0,0.0,True
+unseen_maze_1,"after_unseen1_goal->(1,5)",2500,0.0,9.85,9.85,9.85,9.85,0.0,0.0,0.0,True
+unseen_maze_2,initial,0,0.0,9.5,9.5,9.5,9.5,0.0,0.0,0.0,True
+unseen_maze_2,"after_unseen2_gate+goal(0,5)",2500,0.0,9.7,9.7,9.7,9.7,0.0,0.0,0.0,True
+two_changes,initial,0,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+two_changes,"after_two_changes_1->(1,6)",1837,0.0,9.8,9.8,9.8,9.8,0.0,0.0,0.0,True
+two_changes,"after_two_changes_2->(6,1)",3570,0.0,9.8,9.8,9.8,9.8,0.0,0.0,0.0,True
+tuning_layout,initial,0,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+tuning_layout,"after_tuning_goal_move->(6,0)",2500,0.0,9.75,9.75,9.75,9.75,0.0,0.0,0.0,True
+tuning_layout_2,initial,0,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+tuning_layout_2,"after_tuning2_goal_move->(0,6)",2500,0.0,9.75,9.75,9.75,9.75,0.0,0.0,0.0,True
+tuning_layout_3,initial,0,0.0,9.65,9.65,9.65,9.65,0.0,0.0,0.0,True
+tuning_layout_3,"after_tuning3_goal_move->(6,6)",2500,0.0,9.55,9.55,9.55,9.55,0.0,0.0,0.0,True
