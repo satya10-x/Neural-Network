@@ -1,0 +1,13 @@
+{
+  "mode": "medium",
+  "os": "Darwin 24.6.0 (arm64)",
+  "cpu_model": "Apple M1",
+  "cpu_logical_cores": "8",
+  "python_version": "3.13.4",
+  "torch_version": "2.15.0",
+  "torch_num_threads": "4",
+  "active_device": "cpu",
+  "cuda_available": "False",
+  "gpu_model": "None",
+  "seed": "42"
+}

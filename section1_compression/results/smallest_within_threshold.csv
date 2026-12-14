@@ -1,0 +1,7 @@
+selection_basis,tolerance,reference_teacher,teacher_val_acc,teacher_acc,method,width_fraction,val_acc_mean,val_acc_std,acc_mean,acc_std,total_params,compression_ratio,size_mb,latency_b1_ms,latency_b1_iqr_ms,latency_b256_ms,latency_b256_iqr_ms
+acc_mean_vs_teacher,within_1pct,teacher,0.901667,0.886233,pruned_l2_ft,0.1,0.891556,0.001782,0.8782,0.00197,86945,16.82,0.3349,0.0353,0.0025,0.1487,0.0227
+acc_mean_vs_teacher,within_2pct,teacher,0.901667,0.886233,scratch,0.05,0.886945,0.001575,0.872233,0.003798,41878,34.92,0.1629,0.0314,0.0018,0.1205,0.0354
+val_mean_vs_teacher,within_1pct,teacher,0.901667,0.886233,scratch,0.1,0.892056,0.002524,0.878033,0.005129,86945,16.82,0.3349,0.0341,0.0025,0.1294,0.0115
+val_mean_vs_teacher,within_2pct,teacher,0.901667,0.886233,scratch,0.05,0.886945,0.001575,0.872233,0.003798,41878,34.92,0.1629,0.0314,0.0018,0.1205,0.0354
+val_mean_vs_strongest_teacher(teacher_finetuned),within_1pct,strongest_teacher(teacher_finetuned),0.909778,0.895667,pruned_l2_ft,0.25,0.9045,0.001443,0.893167,0.000404,242762,6.02,0.929,0.0407,0.0038,0.293,0.0682
+val_mean_vs_strongest_teacher(teacher_finetuned),within_2pct,strongest_teacher(teacher_finetuned),0.909778,0.895667,scratch,0.1,0.892056,0.002524,0.878033,0.005129,86945,16.82,0.3349,0.0341,0.0025,0.1294,0.0115
