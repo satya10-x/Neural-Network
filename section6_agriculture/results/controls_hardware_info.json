@@ -1,0 +1,9 @@
+{
+  "mode": "controls",
+  "seed": 42,
+  "elapsed_seconds": 136.08,
+  "python_version": "3.13.4",
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "torch_version": "2.15.0",
+  "device": "cpu"
+}

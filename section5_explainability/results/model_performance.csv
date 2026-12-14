@@ -1,0 +1,13 @@
+task,model,seed,val_accuracy,test_accuracy,train_time_sec
+fashion_mnist_10,SmallCNN_A,42,0.910667,0.8946,66.171
+fashion_mnist_10,DeeperCNN_B,42,0.927667,0.9194,267.339
+breast_cancer,TabularMLP,42,1.0,0.979021,0.0
+breast_cancer,LogisticRegression,42,1.0,0.986014,0.0
+fashion_mnist_10,SmallCNN_A,43,0.912167,0.8987,66.288
+fashion_mnist_10,DeeperCNN_B,43,0.928833,0.9192,269.415
+breast_cancer,TabularMLP,43,1.0,0.972028,0.0
+breast_cancer,LogisticRegression,43,1.0,0.986014,0.0
+fashion_mnist_10,SmallCNN_A,44,0.9125,0.8998,66.687
+fashion_mnist_10,DeeperCNN_B,44,0.930167,0.9229,268.252
+breast_cancer,TabularMLP,44,1.0,0.965035,0.0
+breast_cancer,LogisticRegression,44,1.0,0.986014,0.0

@@ -1,0 +1,13 @@
+{
+  "mode": "medium",
+  "seed": 42,
+  "elapsed_seconds": 105.81,
+  "python_version": "3.13.4",
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "torch_version": "2.15.0",
+  "device": "cpu",
+  "dataset_doi": "10.4121/1ab846cb-c590-4220-9da7-f17e2217f96c.v1",
+  "dataset_url": "https://data.4tu.nl/file/1ab846cb-c590-4220-9da7-f17e2217f96c/ae37215d-71cf-480e-b1ea-6590d042db81",
+  "dataset_license": "CC BY 4.0"
+}
